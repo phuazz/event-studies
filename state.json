@@ -1,10 +1,10 @@
 {
   "contract_version": "1",
   "emitted_by": "event-studies",
-  "emitted_at": "2027-01-01T03:43:05+00:00",
+  "emitted_at": "2027-01-02T03:18:21+00:00",
   "signals": {
     "event_strong_q2": {
-      "as_of": "2027-01-01",
+      "as_of": "2027-01-02",
       "state": "LIVE",
       "value": 22,
       "zone": "window 2026-06-30 → 2027-03-30",
@@ -14,7 +14,7 @@
       "licence": "public",
       "action_hint": "none",
       "source_file": "events_results.json",
-      "computed_at": "2027-01-01T03:42:45.093Z",
+      "computed_at": "2027-01-02T03:17:49.584Z",
       "cadence": "daily"
     }
   }
